@@ -18,13 +18,15 @@ git config --global user.email "pmm0001@qq.com"
 git config --list
 ```
 
+## 远程 git
+
+git init
+git add .
+git commit -m "commit description"
+git branch -M main
+// 在网页端创建一个新的仓库 repo_name
+git remote add origin https://github.com/peers35/repo_name.git
+git push -u origin main
 
 ## git 基础命令
-
-### 查看用户已有的仓库
-
-初始化仓库
-```
-git init
-```
 
